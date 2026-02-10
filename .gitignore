@@ -51,8 +51,6 @@ node_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-.env
-.env.test
 .env.*.local
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -79,7 +77,6 @@ temp/
 *.temp
 
 # IDE and editor-specific files
-.vscode/
 .idea/
 *.sublime-workspace
 *.sublime-project
@@ -89,3 +86,4 @@ temp/
 
 # Windows specific files
 Thumbs.db
+config.bat
